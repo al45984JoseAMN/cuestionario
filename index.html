@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario</title>
+    <style>
+        form{
+            width: 30%;
+            height: 400px;
+            border: 2px solid red;
+            background-color: black;
+            padding: 15px;
+            
+        }
+        label{
+            text-transform: uppercase;
+            color: white;
+            margin-top: 10px;
+            font-size: 14px;
+            display: block;
+        }
+        input,textarea {
+            background-color: transparent;
+            color: white;
+            border: none;
+            border-bottom: 2px dashed gray;
+            width: 20%;
+            margin-bottom: 5px;
+
+        }
+       input:focus, textarea:focus{
+            border-bottom: 3px solid yellow;
+       }
+       button{
+        background-color: #1beae990;
+        color: green;
+        text-transform:  uppercase;
+        font-size: 15px;
+        cursor: pointer;
+        border: none;
+        margin-top: 20px;
+        padding: 8px 15px;
+        display: block;
+       }
+       button:hover{
+            background-color: #1aea90;
+       }
+        
+        
+        
+    </style>
+</head>
+<body>
+    <h1>Cuestionario</h1>
+    
+   <form>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre">
+
+        <label for="apellidos">Apellidos</label>
+        <input type="text" id="apellidos">
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono">
+
+        <label for="correo">Correo</label>
+        <input type="email" id="correo">
+
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" rows="1"></textarea>
+        
+        <button type="submit">Enviar Solicitud</button>
+    </form>
+
+</body>
+</html>
